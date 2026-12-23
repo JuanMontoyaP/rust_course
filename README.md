@@ -4,15 +4,15 @@ This repository represents the notes and exercises for the Rust course.
 
 ## Contents
 
-1. [Guessing Game](./guessing_game/README.md)
-    1. [Prelude](./guessing_game/README.md#prelude)
-    1. [Entry Point](./guessing_game/README.md#entry-point)
-    1. [Storing Values with Variables](./guessing_game/README.md#storing-values-with-variables)
-    1. [References](./guessing_game/README.md#references)
-    1. [Error Handling](./guessing_game/README.md#error-handling)
-    1. [Printing Values with `println!` Placeholders](./guessing_game/README.md#printing-values-with-println-placeholders)
-    1. [Crates and Packages](./guessing_game/README.md#crates-and-packages)
-    1. [`Match` Expression](./guessing_game/README.md#match-expression)
+1. [Guessing Game](./01_guessing_game/README.md)
+    1. [Prelude](./01_guessing_game/README.md#prelude)
+    1. [Entry Point](./01_guessing_game/README.md#entry-point)
+    1. [Storing Values with Variables](./01_guessing_game/README.md#storing-values-with-variables)
+    1. [References](./01_guessing_game/README.md#references)
+    1. [Error Handling](./01_guessing_game/README.md#error-handling)
+    1. [Printing Values with `println!` Placeholders](./01_guessing_game/README.md#printing-values-with-println-placeholders)
+    1. [Crates and Packages](./01_guessing_game/README.md#crates-and-packages)
+    1. [`Match` Expression](./01_guessing_game/README.md#match-expression)
 
 
 1. [References and Borrowing](./references_and_borrowing/README.md)
