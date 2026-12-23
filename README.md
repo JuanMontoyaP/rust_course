@@ -2,21 +2,18 @@
 
 This repository represents the notes and exercises for the Rust course.
 
-## Contents
+## Theory
+1. [Prelude](./docs/basics.md#prelude)
+1. [Entry Point](./docs/basics.md#entry-point)
+1. [Variables & Mutability](./docs/variables.md)
+    1. [Declaring Constants](./docs/variables.md#declaring-constants)
+    1. [Shadowing](./docs/variables.md#shadowing)
 
-1. [Guessing Game](./01_guessing_game/README.md)
-    1. [Prelude](./01_guessing_game/README.md#prelude)
-    1. [Entry Point](./01_guessing_game/README.md#entry-point)
-    1. [Storing Values with Variables](./01_guessing_game/README.md#variables--mutability)
-        1. [Declaring Constants](./01_guessing_game/README.md#declaring-constants)
-        1. [Shadowing](./01_guessing_game/README.md#shadowing)
-    1. [References](./01_guessing_game/README.md#references)
-    1. [Error Handling](./01_guessing_game/README.md#error-handling)
-    1. [Printing Values with `println!` Placeholders](./01_guessing_game/README.md#printing-values-with-println-placeholders)
-    1. [Crates and Packages](./01_guessing_game/README.md#crates-and-packages)
-    1. [`Match` Expression](./01_guessing_game/README.md#match-expression)
-
-
+1. [References](./01_guessing_game/README.md#references)
+1. [Error Handling](./01_guessing_game/README.md#error-handling)
+1. [Printing Values with `println!` Placeholders](./01_guessing_game/README.md#printing-values-with-println-placeholders)
+1. [Crates and Packages](./01_guessing_game/README.md#crates-and-packages)
+1. [`Match` Expression](./01_guessing_game/README.md#match-expression)
 1. [References and Borrowing](./references_and_borrowing/README.md)
 1. [Structs](./structs/README.md)
 1. [Enums](./enums/README.md)
@@ -29,6 +26,12 @@ This repository represents the notes and exercises for the Rust course.
 1. [Macros](./macros/README.md)
 1. [Concurrency](./concurrency/README.md)
 1. [Async Programming](./async_programming/README.md)
+
+
+## Exercises
+
+1. [Guessing Game](./01_guessing_game/README.md)
+1. [Fibonacci](./02_fibonacci/README.md)
 
 ## Cargo Commands
 
@@ -43,3 +46,4 @@ This repository represents the notes and exercises for the Rust course.
 ## Bibliography
 
 - [The Rust Programming Language](https://doc.rust-lang.org/book/title-page.html)
+- [Comprehensive Rust 🦀](https://google.github.io/comprehensive-rust/index.html)
