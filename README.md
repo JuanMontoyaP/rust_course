@@ -8,6 +8,10 @@ This repository represents the notes and exercises for the Rust course.
 1. [Variables & Mutability](./docs/variables.md)
     1. [Declaring Constants](./docs/variables.md#declaring-constants)
     1. [Shadowing](./docs/variables.md#shadowing)
+    1. [Data Types](./docs/variables.md#data-types)
+        1. [Scalar Types](./docs/variables.md#scalar-types)
+        1. [Compound Types](./docs/variables.md#compound-types)
+1. [Functions](./docs/basics.md#functions)
 
 1. [References](./01_guessing_game/README.md#references)
 1. [Error Handling](./01_guessing_game/README.md#error-handling)

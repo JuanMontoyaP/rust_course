@@ -15,3 +15,6 @@ fn main() {
     // program logic goes here
 }
 ```
+
+# Functions
+
