@@ -2,18 +2,18 @@
 
 ## Table of Contents
 
-- [Variables & Mutability](#variables--mutability)
-- [Declaring Constants](#declaring-constants)
-- [Shadowing](#shadowing)
-- [Data Types](#data-types)
-    - [Scalar Types](#scalar-types)
-        - [Integer Types](#integer-types)
-        - [Floating-Point Types](#floating-point-types)
-        - [Boolean Type](#boolean-type)
-        - [Character Type](#character-type)
-    - [Compound Types](#compound-types)
-        - [Tuples](#tuples)
-        - [Arrays](#arrays)
+1. [Variables & Mutability](#variables--mutability)
+1. [Declaring Constants](#declaring-constants)
+1. [Shadowing](#shadowing)
+1. [Data Types](#data-types)
+    1. [Scalar Types](#scalar-types)
+        1. [Integer Types](#integer-types)
+        1. [Floating-Point Types](#floating-point-types)
+        1. [Boolean Type](#boolean-type)
+        1. [Character Type](#character-type)
+    1. [Compound Types](#compound-types)
+        1. [Tuples](#tuples)
+        1. [Arrays](#arrays)
 
 ## Variables & Mutability
 

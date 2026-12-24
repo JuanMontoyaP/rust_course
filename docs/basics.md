@@ -2,11 +2,11 @@
 
 ## Table of Contents
 
-- [Prelude](#prelude)
-- [Entry Point](#entry-point)
-- [Functions](#functions)
-    - [Statements and Expressions](#statements-and-expressions)
-    - [Functions with Return Values](#functions-with-return-values)
+1. [Prelude](#prelude)
+1. [Entry Point](#entry-point)
+1. [Functions](#functions)
+    1. [Statements and Expressions](#statements-and-expressions)
+    1. [Functions with Return Values](#functions-with-return-values)
 
 ## Prelude
 
